@@ -1,0 +1,5 @@
+# DSR-sanitizer advanced edition: open-source libraries used when installed for python3.
+pymorphy3>=2.0            # case forms from the full Russian dictionary (MIT)
+pymorphy3-dicts-ru        # its dictionary (MIT)
+natasha>=1.6              # people, places, organisations; pulls in numpy (MIT)
+defusedxml>=0.7           # hardened XML parsing (PSF)
